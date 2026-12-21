@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_gamedev_asset_pipeline|atlas_gamedev_code_explorer|atlas_gamedev_engine_dev|atlas_gamedev_gameplay_dev|atlas_gamedev_level_designer|atlas_gamedev_qa_tester)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_gamedev_asset_pipeline|atlas_gamedev_code_explorer|atlas_gamedev_engine_dev|atlas_gamedev_gameplay_dev|atlas_gamedev_level_designer|atlas_gamedev_qa_tester)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

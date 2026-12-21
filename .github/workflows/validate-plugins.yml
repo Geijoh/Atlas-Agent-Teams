@@ -12,6 +12,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check Codex packages
+        run: |
+          python3 scripts/codex.py check
+          python3 scripts/test_atlas.py
+
       - name: Validate marketplace.json
         run: |
           echo "Validating marketplace.json..."
@@ -31,7 +40,7 @@ jobs:
       - name: Validate team plugin.json files
         run: |
           echo "Validating team plugin.json files..."
-          for f in teams/*/. claude-plugin/plugin.json; do
+          for f in teams/*/.claude-plugin/plugin.json; do
             if [ -f "$f" ]; then
               echo "  Checking $f"
               python3 -c "

@@ -1,0 +1,7 @@
+{
+  "name": "atlas-documentation",
+  "version": "1.0.0",
+  "description": "Documentation team for technical writing, API documentation, tutorials, and guides",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

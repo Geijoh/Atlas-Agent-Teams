@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_documentation_api_docs_specialist|atlas_documentation_doc_analyst|atlas_documentation_doc_reviewer|atlas_documentation_technical_writer|atlas_documentation_tutorial_author)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_documentation_api_docs_specialist|atlas_documentation_doc_analyst|atlas_documentation_doc_reviewer|atlas_documentation_technical_writer|atlas_documentation_tutorial_author)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

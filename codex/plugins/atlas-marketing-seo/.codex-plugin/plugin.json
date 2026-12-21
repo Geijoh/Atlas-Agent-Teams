@@ -1,0 +1,7 @@
+{
+  "name": "atlas-marketing-seo",
+  "version": "1.0.0",
+  "description": "Marketing, SEO, and social media team for content creation, optimization, and engagement",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

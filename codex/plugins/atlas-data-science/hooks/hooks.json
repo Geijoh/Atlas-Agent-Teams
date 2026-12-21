@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_datascience_data_analyst|atlas_datascience_data_engineer|atlas_datascience_data_explorer|atlas_datascience_ml_engineer|atlas_datascience_mlops_engineer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_datascience_data_analyst|atlas_datascience_data_engineer|atlas_datascience_data_explorer|atlas_datascience_ml_engineer|atlas_datascience_mlops_engineer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

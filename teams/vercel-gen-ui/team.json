@@ -19,6 +19,46 @@
     "vercel-ai-sdk",
     "ai-elements"
   ],
-  "hooks": ["team-logger"],
-  "primaryAgent": "nextjs-dev"
+  "hooks": [
+    "team-logger"
+  ],
+  "primaryAgent": "nextjs-dev",
+  "team": "vercel-gen-ui",
+  "members": [
+    {
+      "agent": "vercel-deployment-specialist",
+      "role": "Deployment specialist",
+      "model": "sonnet",
+      "phase": "review"
+    },
+    {
+      "agent": "nextjs-dev",
+      "role": "Next.js developer",
+      "model": "sonnet",
+      "phase": "execution"
+    },
+    {
+      "agent": "vercel-ai-sdk-expert",
+      "role": "AI SDK expert",
+      "model": "sonnet",
+      "phase": "discovery"
+    },
+    {
+      "agent": "vercel-ai-elements-dev",
+      "role": "AI Elements developer",
+      "model": "sonnet",
+      "phase": "execution"
+    }
+  ],
+  "workflows": {
+    "feature": {
+      "phases": [
+        "discovery",
+        "planning",
+        "execution",
+        "review",
+        "summary"
+      ]
+    }
+  }
 }

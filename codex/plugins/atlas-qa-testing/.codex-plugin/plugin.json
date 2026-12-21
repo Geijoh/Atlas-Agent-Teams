@@ -1,0 +1,7 @@
+{
+  "name": "atlas-qa-testing",
+  "version": "1.0.0",
+  "description": "QA and testing team for automated testing, test coverage, performance testing, and quality assurance",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

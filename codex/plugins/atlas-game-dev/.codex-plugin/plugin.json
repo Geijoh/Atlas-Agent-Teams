@@ -1,0 +1,7 @@
+{
+  "name": "atlas-game-dev",
+  "version": "1.0.0",
+  "description": "Multi-engine game development team with Unity, Unreal, Godot, Three.js/R3F, and Orleans agents that collaborate through phased workflows",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

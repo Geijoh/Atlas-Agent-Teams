@@ -1,0 +1,7 @@
+{
+  "name": "atlas-data-science",
+  "version": "1.0.0",
+  "description": "Data science and machine learning team for data analysis, ML model development, and MLOps",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

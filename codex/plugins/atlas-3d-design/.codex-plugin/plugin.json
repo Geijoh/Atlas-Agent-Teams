@@ -1,0 +1,7 @@
+{
+  "name": "atlas-3d-design",
+  "version": "1.0.0",
+  "description": "3D design team for modeling, animation, rigging, texturing, VTuber creation, and asset optimization with 7 specialist agents",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}
