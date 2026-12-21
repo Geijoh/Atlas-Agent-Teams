@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_design_design_reviewer|atlas_design_interaction_designer|atlas_design_ui_designer|atlas_design_user_researcher|atlas_design_ux_designer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_design_design_reviewer|atlas_design_interaction_designer|atlas_design_ui_designer|atlas_design_user_researcher|atlas_design_ux_designer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

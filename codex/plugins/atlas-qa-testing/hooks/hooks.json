@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_qa_automation_engineer|atlas_qa_manual_tester|atlas_qa_performance_tester|atlas_qa_qa_reviewer|atlas_qa_test_analyst)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_qa_automation_engineer|atlas_qa_manual_tester|atlas_qa_performance_tester|atlas_qa_qa_reviewer|atlas_qa_test_analyst)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

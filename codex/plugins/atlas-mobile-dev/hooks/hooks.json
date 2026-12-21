@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_mobile_android_developer|atlas_mobile_cross_platform_dev|atlas_mobile_ios_developer|atlas_mobile_mobile_analyst|atlas_mobile_mobile_qa)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_mobile_android_developer|atlas_mobile_cross_platform_dev|atlas_mobile_ios_developer|atlas_mobile_mobile_analyst|atlas_mobile_mobile_qa)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

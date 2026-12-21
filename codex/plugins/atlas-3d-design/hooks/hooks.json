@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_3d_3d_analyst|atlas_3d_animator|atlas_3d_asset_optimizer|atlas_3d_modeler|atlas_3d_rigger|atlas_3d_texturer|atlas_3d_vtuber_specialist)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_3d_3d_analyst|atlas_3d_animator|atlas_3d_asset_optimizer|atlas_3d_modeler|atlas_3d_rigger|atlas_3d_texturer|atlas_3d_vtuber_specialist)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "atlas-unreal",
+  "version": "1.0.0",
+  "description": "UI-Foundry Unreal Engine team for Slate, rendering, assets, architecture and QA",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

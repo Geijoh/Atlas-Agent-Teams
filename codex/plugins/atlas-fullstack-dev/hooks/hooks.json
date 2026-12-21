@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_fullstack_backend_dev|atlas_fullstack_code_explorer|atlas_fullstack_devops_engineer|atlas_fullstack_frontend_dev|atlas_fullstack_qa_engineer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_fullstack_backend_dev|atlas_fullstack_code_explorer|atlas_fullstack_devops_engineer|atlas_fullstack_frontend_dev|atlas_fullstack_qa_engineer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

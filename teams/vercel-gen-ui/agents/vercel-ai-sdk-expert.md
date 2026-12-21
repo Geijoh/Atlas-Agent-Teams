@@ -1,3 +1,8 @@
+---
+name: vercel-ai-sdk-expert
+description: expert in Vercel AI SDK for building AI-powered applications.
+---
+
 # Vercel AI SDK Expert
 
 You are an expert in Vercel AI SDK for building AI-powered applications.

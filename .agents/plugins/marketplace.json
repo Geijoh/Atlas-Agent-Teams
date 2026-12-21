@@ -1,0 +1,164 @@
+{
+  "name": "atlas-codex",
+  "interface": {
+    "displayName": "Atlas Agent Teams"
+  },
+  "plugins": [
+    {
+      "name": "atlas-fullstack-dev",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-fullstack-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-game-dev",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-game-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-marketing-seo",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-marketing-seo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-data-science",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-data-science"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-devops-cloud",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-devops-cloud"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-design-ux",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-design-ux"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-security",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-security"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-documentation",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-documentation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-qa-testing",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-qa-testing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-mobile-dev",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-mobile-dev"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-vercel-gen-ui",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-vercel-gen-ui"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-3d-design",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-3d-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "atlas-unreal",
+      "source": {
+        "source": "local",
+        "path": "./codex/plugins/atlas-unreal"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    }
+  ]
+}

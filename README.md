@@ -1,4 +1,29 @@
-# Atlas Agents - Claude Code Plugin Marketplace
+# Atlas Agent Teams for Codex and Claude Code
+
+This fork of [Monumental Systems' Atlas](https://github.com/MonumentalSystems/Atlas-Agent-Teams)
+ships 13 Codex teams with 67 specialist profiles. The original 12 Claude teams remain under
+[teams](teams). The additional Unreal team focuses on UI-Foundry.
+
+## Codex quick start
+
+Install the UI-Foundry team with Codex CLI. Open a new thread after installation.
+
+```sh
+codex plugin marketplace add https://github.com/Geijoh/Atlas-Agent-Teams.git
+codex plugin add atlas-unreal@atlas-codex
+```
+
+In a UI-Foundry checkout, try this read-only review.
+
+> $atlas-unreal:atlas-unreal Review the current diff for Slate usability and rendering
+> cost in parallel. Ask QA to verify both reports. Give file references and test gaps.
+> Make no changes.
+
+For named native agents, clone this fork and run `python3 scripts/codex.py agents unreal`
+from its root before starting a new thread. Without this step the coordinator passes the
+bundled roles to ordinary Codex subagents. [Setup, available teams and tests](codex/README.md).
+
+## Claude Code
 
 Agent team plugins for Claude Code. Each team is a pre-configured group of specialized agents that collaborate through phased workflows to deliver high-quality results.
 

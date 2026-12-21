@@ -1,0 +1,7 @@
+{
+  "name": "atlas-mobile-dev",
+  "version": "1.0.0",
+  "description": "Mobile development team for iOS, Android, and cross-platform applications",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

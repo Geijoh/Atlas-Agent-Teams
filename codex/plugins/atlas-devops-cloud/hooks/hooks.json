@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_devops_ci_cd_engineer|atlas_devops_cloud_architect|atlas_devops_infra_explorer|atlas_devops_security_engineer|atlas_devops_sre_engineer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_devops_ci_cd_engineer|atlas_devops_cloud_architect|atlas_devops_infra_explorer|atlas_devops_security_engineer|atlas_devops_sre_engineer)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

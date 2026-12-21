@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "^(atlas_marketing_content_analyzer|atlas_marketing_content_reviewer|atlas_marketing_content_writer|atlas_marketing_seo_specialist|atlas_marketing_social_manager)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^(atlas_marketing_content_analyzer|atlas_marketing_content_reviewer|atlas_marketing_content_writer|atlas_marketing_seo_specialist|atlas_marketing_social_manager)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${PLUGIN_ROOT}/hooks/events.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

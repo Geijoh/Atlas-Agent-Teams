@@ -1,0 +1,7 @@
+{
+  "name": "atlas-security",
+  "version": "1.0.0",
+  "description": "Security team for code security, vulnerability scanning, threat analysis, and compliance",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

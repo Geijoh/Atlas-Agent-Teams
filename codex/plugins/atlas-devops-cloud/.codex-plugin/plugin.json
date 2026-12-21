@@ -1,0 +1,7 @@
+{
+  "name": "atlas-devops-cloud",
+  "version": "1.0.0",
+  "description": "DevOps and cloud team for infrastructure, CI/CD, deployment, and observability",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}
